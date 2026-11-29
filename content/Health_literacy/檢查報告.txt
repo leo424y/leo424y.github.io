@@ -1,0 +1,8 @@
+data: 22
+note: 21
+idea: 10
+term: 42
+moc: 5
+Unresolved internal wikilinks: 0
+Notes not linked from guide: 0
+Missing required sections in data/note/idea: 0
