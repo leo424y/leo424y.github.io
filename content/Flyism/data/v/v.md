@@ -26,7 +26,7 @@
 優先閱讀
 
 **1. Dissociating Meditation Proficiency and Experience Dependent EEG Changes During Traditional Vipassana Meditation Practice（2018）**
-[[v1a]] [[v1g]]
+[[v1a]] [[v1G]]
 作者：Panth 等人
 
 Biological Psychology · DOI: 10.1016/j.biopsycho.2018.03.004

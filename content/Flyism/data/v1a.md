@@ -200,7 +200,7 @@ Sciety+1
 以下兩篇使用其他研究團隊先前收集的內觀 EEG 開放資料，重新分析原始腦波。它們不是對 2018 年 Kakumanu 研究的直接重複實驗，但提供新的分析角度。
 
 ## **4. 2024：內觀者的超慢腦波活動有所降低**
-
+[[v1A4A]]
 [**Meditation-type specific reduction in infra-slow activity of electroencephalogram (2024)**](https://notebook.google.com/notebook/96843eb8-b4b5-4291-99c0-6419705c3083?authuser=9)
 
 作者：Duho Sihn、Junsuk Kim、Sung-Phil Kim。
@@ -240,7 +240,7 @@ PubMed+1
 ## **5. 2024：不同禪修方法具有不同的大腦內在時間尺度**
 
 [**Intrinsic neural timescales exhibit different lengths in distinct meditation techniques (2024)**](https://notebook.google.com/notebook/7229336a-40df-4088-bcb4-1b81733f7dff?authuser=1)
-
+[[v15]]
 作者：Bianca Ventura、Yasir Çatal、Angelika Wolman、Georg Northoff 等。
 
 - 期刊：NeuroImage
