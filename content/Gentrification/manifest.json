@@ -1,0 +1,20 @@
+{
+  "topic": "Gentrification",
+  "language": "Traditional Chinese",
+  "generated_on": "2026-12-03",
+  "directories": {
+    "data": 21,
+    "note": 15,
+    "idea": 8,
+    "term": 23,
+    "moc": 4
+  },
+  "root_guide": "Gentrification.md",
+  "missing_wikilinks": [],
+  "mermaid_errors": [],
+  "root_link_coverage": {
+    "linked": 71,
+    "total": 71,
+    "remaining": []
+  }
+}

@@ -57,7 +57,7 @@ Damian Milton 提出的 [[Double_empathy_problem|雙重同理心問題]]指出�
 
 ## 從個人修習走向互相照顧的共同體
 
-[[Dhamma_service|法工]]與內觀中心的運作，仰賴學員、老師及服務者共同維護修習環境。如果[[Dhamma_service|服務]]只要求參與者符合既有流程，卻不願理解不同人的處境，便容易把制度的便利誤認為普遍性。若服務者能以[[Flyism/in/Nonviolent_Communication|非暴力溝通]]詢問需求、以[[Cultural_humility|文化謙遜]]承認自己不一定理解他人的經驗，並透過[[Mutual_aid|互助]]讓支持成為共同責任，修習共同體就更有機會實踐[[Interdependence|互賴]]。
+[[Dhamma_service|法工]]與內觀中心的運作，仰賴學員、老師及服務者共同維護修習環境。如果[[Dhamma_service|服務]]只要求參與者符合既有流程，卻不願理解不同人的處境，便容易把制度的便利誤認為普遍性。若服務者能以[[Nonviolent_Communication_|非暴力溝通]]詢問需求、以[[Cultural_humility|文化謙遜]]承認自己不一定理解他人的經驗，並透過[[Mutual_aid|互助]]讓支持成為共同責任，修習共同體就更有機會實踐[[Interdependence|互賴]]。
 
 這也讓[[Engaged_Buddhism|入世佛教]]、[[Social_model_of_disability|障礙的社會模式]]與[[Universal_design|通用設計]]產生交會：修行不只發生在個人的坐墊上，也體現在我們如何安排空間、分配注意力、聆聽需求，以及對待與自己不同的人。
 

@@ -67,7 +67,7 @@
 1. **感受：** 先辨認身體與環境正在發生什麼，留意 [[Vedanā|受]]、感官負荷及情緒變化，而不是立刻把感受等同於事實。
 2. **暫停：** 透過 [[Vipassana|內觀]] 與 [[Equanimity|平等心]]，在刺激與行動之間創造空間，降低慣性反應造成的傷害。
 3. **理解：** 以 [[First-person_narrative|第一人稱敘事]]、對話與多模態表達，確認他人的經驗，不預設自己的感受就是普遍標準。
-4. **協商：** 透過 [[Nonviolent_Communication|非暴力溝通]]、[[Shared_decision-making_in_medicine|共同決策]] 的精神與參與式程序，清楚說明需求、限制、權責與可行選項。
+4. **協商：** 透過 [[Nonviolent_Communication_|非暴力溝通]]、[[Shared_decision-making_in_medicine|共同決策]] 的精神與參與式程序，清楚說明需求、限制、權責與可行選項。
 5. **共作：** 以 [[Mutual_aid|互助]]、[[Community_development|社區發展]] 與 [[Participatory_democracy|參與式民主]]，把個別善意轉成可持續的集體安排。
 6. **回饋：** 檢視行動是否真的減少傷害、提升參與與公平；若效果不佳，就修正規則與資源分配，而非只責怪個人不夠努力。
 

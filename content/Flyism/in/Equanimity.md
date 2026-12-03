@@ -24,7 +24,7 @@
 
 初期佛教文獻的研究整理也提醒，平等心並非任何時候都代表保持沉默。當有人受到欺凌或傷害時，出於慈悲而適時勸誡、制止或保護，可能比袖手旁觀更恰當。因此，平等心不是「不分是非」，而是避免因愛憎、恐懼或自我形象而失去判斷；它讓行動更有分寸，而不是讓行動消失。
 
-這個區分也能延伸到日常關係。透過[[Flyism/in/Nonviolent_Communication|非暴力溝通]]與[[Mentalization|心智化]]，我們可以同時承認自己的感受與需要，也嘗試理解對方的處境；透過[[Restorative_justice|修復式正義]]，把焦點從報復轉向傷害、責任與修復。平等心不是要求受傷的人忍耐，也不是替不公義找藉口。
+這個區分也能延伸到日常關係。透過[[Nonviolent_Communication_|非暴力溝通]]與[[Mentalization|心智化]]，我們可以同時承認自己的感受與需要，也嘗試理解對方的處境；透過[[Restorative_justice|修復式正義]]，把焦點從報復轉向傷害、責任與修復。平等心不是要求受傷的人忍耐，也不是替不公義找藉口。
 
 ## 四、從個人修習走向共同生活
 
@@ -56,4 +56,4 @@
 
 ## 相關卡片
 
-[[Flyism/in/Equanimity|平等心]] · [[Vipassana_Movement|內觀運動]] · [[Three_marks_of_existence|三法印]] · [[Four_Noble_Truths|四聖諦]] · [[Noble_Eightfold_Path|八正道]] · [[Brahmavihara|四梵住]] · [[Self-regulation|自我調節]] · [[Interoception|內感受]] · [[Metacognition|後設認知]] · [[Flyism/in/Nonviolent_Communication|非暴力溝通]] · [[Mutual_aid|互助]]
+[[Flyism/in/Equanimity|平等心]] · [[Vipassana_Movement|內觀運動]] · [[Three_marks_of_existence|三法印]] · [[Four_Noble_Truths|四聖諦]] · [[Noble_Eightfold_Path|八正道]] · [[Brahmavihara|四梵住]] · [[Self-regulation|自我調節]] · [[Interoception|內感受]] · [[Metacognition|後設認知]] · [[Nonviolent_Communication_|非暴力溝通]] · [[Mutual_aid|互助]]
