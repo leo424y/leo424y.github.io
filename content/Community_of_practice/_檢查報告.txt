@@ -1,0 +1,3 @@
+Markdown file counts: {'data': 22, 'note': 29, 'idea': 9, 'term': 20, 'moc': 3}
+Total markdown files: 85
+Unresolved wiki links: None
