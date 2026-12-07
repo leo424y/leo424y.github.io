@@ -1,0 +1,16 @@
+{
+  "topic": "Asset-based_community_development",
+  "language": "Traditional Chinese",
+  "folders": {
+    "data": 21,
+    "note": 18,
+    "idea": 10,
+    "term": 16,
+    "moc": 5
+  },
+  "root_markdown_files": 2,
+  "total_markdown_files": 72,
+  "missing_wikilinks": [],
+  "sources_in_data": 21,
+  "research_cutoff": "2026-12-04"
+}
