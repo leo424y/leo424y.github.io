@@ -1,0 +1,21 @@
+{
+  "topic": "Decidim",
+  "created": "2026-12-08",
+  "root_file": "Decidim.md",
+  "folder_counts": {
+    "data": 18,
+    "note": 14,
+    "idea": 8,
+    "term": 27,
+    "moc": 5
+  },
+  "markdown_files_total": 73,
+  "broken_wikilinks": 0,
+  "quality_checks": [
+    "All Obsidian wikilinks resolve to a Markdown filename in this folder.",
+    "Literature, permanent, and idea cards use the requested 思與行 / 參考 structure.",
+    "Concept notes include Chinese and English Wikipedia search links.",
+    "MOC notes include Mermaid relationship diagrams and concept links.",
+    "Root guide contains a synthesized thesis, full reading route, and links into all note layers."
+  ]
+}
