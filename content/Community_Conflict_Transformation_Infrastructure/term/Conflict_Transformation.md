@@ -1,0 +1,1 @@
+衝突轉化是透過改變衝突中的關係、權力結構、制度安排與文化敘事，處理衝突的深層生成條件，而不只尋求暫時停火或單一協議。\n\n相關概念：[[Community_Mediation]]、[[Peacebuilding]]、[[Systems_Thinking]]。\n\n維基百科：[中文：衝突解決](https://zh.wikipedia.org/wiki/衝突解決)；[English: Conflict_resolution](https://en.wikipedia.org/wiki/Conflict_resolution)

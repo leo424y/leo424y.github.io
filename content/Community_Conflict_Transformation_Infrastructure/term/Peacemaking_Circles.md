@@ -1,0 +1,1 @@
+和平圈／修復圈是一種以圓圈對話、輪流發言與共同承擔為特徵的群體修復實踐；其意義依特定社群文化與治理脈絡而異，不能脫離原住民族知識主體而被任意挪用。\n\n相關概念：[[Restorative_Justice]]、[[Indigenous_Knowledge]]、[[Community_Mediation]]。\n\n維基百科：[English: Peacemaking](https://en.wikipedia.org/wiki/Peacemaking)

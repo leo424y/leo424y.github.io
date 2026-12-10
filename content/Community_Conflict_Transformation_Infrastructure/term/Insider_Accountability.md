@@ -1,0 +1,1 @@
+內部調解者問責是要求地方調解者揭露利益衝突、遵守保密與安全規範、接受申訴及外部督導，並對越權或偏袒負責的制度安排。\n\n相關概念：[[Accountability]]、[[Procedural_Justice]]、[[Community_Mediation]]。\n\n維基百科：[中文：問責](https://zh.wikipedia.org/wiki/問責)；[English: Accountability](https://en.wikipedia.org/wiki/Accountability)

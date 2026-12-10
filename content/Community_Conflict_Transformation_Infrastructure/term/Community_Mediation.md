@@ -1,0 +1,1 @@
+社區調解是由社區內或貼近社區的中立協助者，促進爭端當事人自願溝通、釐清需求並探索可接受方案的程序。它通常處理鄰里、家庭外部關係或地方公共事務爭議，但須設有高風險案件排除與正式救濟轉介。\n\n相關概念：[[Conflict_Transformation]]、[[Restorative_Justice]]、[[Procedural_Justice]]。\n\n維基百科： [中文：調解](https://zh.wikipedia.org/wiki/調解)；[English: Mediation](https://en.wikipedia.org/wiki/Mediation)

@@ -1,0 +1,1 @@
+權力不對等指衝突各方在資源、地位、資訊、社會支持、制度影響力或施加傷害能力上的差異。它會影響發言、同意、退出與協議履行的真實自由。\n\n相關概念：[[Intersectionality]]、[[Procedural_Justice]]、[[Community_Mediation]]。\n\n維基百科：[English: Power_(social_and_political)](https://en.wikipedia.org/wiki/Power_(social_and_political))

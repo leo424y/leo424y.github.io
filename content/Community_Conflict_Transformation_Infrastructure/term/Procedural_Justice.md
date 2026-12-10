@@ -1,0 +1,1 @@
+程序正義關注決策過程是否公平，包括發聲機會、中立性、尊重、透明與可信賴動機。即使結果不完全符合個人期待，公平程序仍可能提升制度正當性。\n\n相關概念：[[Community_Mediation]]、[[Accountability]]、[[Trust]]。\n\n維基百科：[中文：程序正義](https://zh.wikipedia.org/wiki/程序正義)；[English: Procedural_justice](https://en.wikipedia.org/wiki/Procedural_justice)

@@ -1,0 +1,1 @@
+修復式司法是一種回應傷害的正義取向，重視受害者需求、加害者責任、關係修復及社群參與；其實踐必須避免強迫受害者和解或放棄法律權利。\n\n相關概念：[[Community_Mediation]]、[[Peacemaking_Circles]]、[[Procedural_Justice]]。\n\n維基百科：[中文：修復式司法](https://zh.wikipedia.org/wiki/修復式司法)；[English: Restorative_justice](https://en.wikipedia.org/wiki/Restorative_justice)

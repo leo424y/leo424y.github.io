@@ -1,0 +1,1 @@
+內部調解是由身處衝突社會、熟悉地方關係與情境的行動者促進對話與降溫。其優勢是脈絡知識與信任網絡，風險則包括派系偏袒、報復與安全威脅。\n\n相關概念：[[Community_Mediation]]、[[Peacebuilding]]、[[Social_Capital]]。\n\n維基百科：[English: Mediation](https://en.wikipedia.org/wiki/Mediation)
