@@ -1,0 +1,1 @@
+政治生態學研究環境變遷如何與權力、資本、殖民歷史、制度及社會不平等交織。它提醒地方環境問題不能只用自然科學或技術管理解釋。\n\n雙向連結：[[Bioregionalism]]、[[Environmental Justice]]、[[Scale Politics]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/政治生態學)｜[English](https://en.wikipedia.org/wiki/Political_ecology)

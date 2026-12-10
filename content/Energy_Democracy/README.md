@@ -1,12 +1,12 @@
 # Energy_Democracy
 
-能源民主與社群能源治理知識書，適用 Obsidian。
+Obsidian-compatible Markdown knowledge book.
 
-- `data/` 文獻筆記
-- `note/` 永久筆記
-- `idea/` 靈感筆記
-- `term/` 概念定義
-- `moc/` Mermaid 概念地圖
-- `Energy_Democracy.md` 全書導讀
+- `data/`：文獻筆記，含來源連結
+- `note/`：永久筆記，原子化觀點與交叉連結
+- `idea/`：靈感筆記，延伸思考與可行動提案
+- `term/`：概念定義與中英文維基百科入口
+- `moc/`：概念地圖與 Mermaid 關係圖
+- `Energy_Democracy.md`：全書導讀與閱讀路徑
 
-文獻以 DOI、期刊與研究機構頁面連結為主；引用細節應以原文核對。
+將整個資料夾放入 Obsidian Vault 即可使用。若資料夾已存在同名筆記，匯入前請先比較，避免覆蓋既有內容。

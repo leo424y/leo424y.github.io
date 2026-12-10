@@ -1,0 +1,1 @@
+自然權利是承認河流、森林或生態系具有自身利益與法律上可被代表的權利主張。制度設計需處理代表權、問責、救濟與實際執行。\n\n雙向連結：[[Te Awa Tupua]]、[[Buen Vivir]]、[[Environmental Law]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/自然權利)｜[English](https://en.wikipedia.org/wiki/Rights_of_nature)

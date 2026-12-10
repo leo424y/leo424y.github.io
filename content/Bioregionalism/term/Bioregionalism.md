@@ -1,0 +1,1 @@
+生物區域主義是一種以生態關係與地方文化為重要參照，重新思考人類居住、治理、經濟與環境責任的思想與實踐。其內部存在不同政治立場，必須接受去殖民與權力分析。\n\n雙向連結：[[Bioregion]]、[[Political Ecology]]、[[Watershed Governance]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/生物區域主義)｜[English](https://en.wikipedia.org/wiki/Bioregionalism)

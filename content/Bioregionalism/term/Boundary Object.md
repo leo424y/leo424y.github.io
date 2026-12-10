@@ -1,0 +1,1 @@
+邊界物是不同社群能共同使用、但各自賦予不同意義的概念或物件。它能促進跨專業協作，也可能掩蓋群體間的權力差異。\n\n雙向連結：[[Watershed Governance]]、[[Place-Based Knowledge]]、[[Knowledge Commons]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/邊界物)｜[English](https://en.wikipedia.org/wiki/Boundary_object)

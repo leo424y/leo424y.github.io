@@ -1,0 +1,1 @@
+流域治理是以水系及集水區為重要尺度，協調土地利用、水資源、生態保育與社會參與的治理方式。其邊界常跨越行政區，需要跨層級協作。\n\n雙向連結：[[Bioregion]]、[[Boundary Object]]、[[Polycentric Governance]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/流域)｜[English](https://en.wikipedia.org/wiki/Watershed)

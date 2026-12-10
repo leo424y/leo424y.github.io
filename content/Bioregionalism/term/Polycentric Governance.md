@@ -1,0 +1,1 @@
+多中心治理是由多個具有一定自主性、彼此協調與互相監督的決策中心共同治理公共問題。它不等於權力完全分散，仍需處理尺度、協調、問責與資源不平等。\n\n雙向連結：[[Watershed Governance]]、[[Commons]]、[[Scale Politics]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/多中心治理)｜[English](https://en.wikipedia.org/wiki/Polycentricity)

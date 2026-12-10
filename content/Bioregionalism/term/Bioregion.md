@@ -1,0 +1,1 @@
+生物區域是由流域、地形、氣候、物種、棲地與人類生活關係交織形成的生態文化區域。它不必與行政區重合，也不一定只有一種固定邊界。\n\n雙向連結：[[Bioregionalism]]、[[Watershed Governance]]、[[Place-Based Knowledge]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/生物區域)｜[English](https://en.wikipedia.org/wiki/Bioregion)

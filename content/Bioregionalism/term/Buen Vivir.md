@@ -1,0 +1,1 @@
+Buen Vivir（美好生活／良善生活）是源自安地斯原住民族思想並進入厄瓜多、玻利維亞政治討論的概念，強調社群、自然與生活福祉的關係，不宜簡化為一般幸福指標或西方永續發展的同義詞。\n\n雙向連結：[[Rights of Nature]]、[[Indigenous Governance]]、[[Bioregionalism]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/Buen_vivir)｜[English](https://en.wikipedia.org/wiki/Buen_vivir)

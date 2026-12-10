@@ -1,0 +1,1 @@
+Te Awa Tupua 是紐西蘭 Whanganui River 的法律與治理框架，將河流承認為法律人格，並透過代表機制與協作安排承擔河流整體健康與福祉。\n\n雙向連結：[[Rights of Nature]]、[[Indigenous Governance]]、[[Watershed Governance]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/自然權利)｜[English](https://en.wikipedia.org/wiki/Whanganui_River)

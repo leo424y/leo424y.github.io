@@ -1,0 +1,1 @@
+尺度政治研究地方、區域、國家與全球等空間尺度如何被建構、爭奪與治理。尺度不是中立容器，改變治理尺度也會重新分配權力。\n\n雙向連結：[[Political Ecology]]、[[Polycentric Governance]]、[[Bioregionalism]]\n\n維基百科：[中文](https://zh.wikipedia.org/wiki/尺度_(地理學))｜[English](https://en.wikipedia.org/wiki/Scale_(spatial))
