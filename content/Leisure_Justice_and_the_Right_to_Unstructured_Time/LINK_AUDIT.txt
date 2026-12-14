@@ -1,0 +1,3 @@
+Markdown files: 53
+Missing wikilink targets: 0
+Files not directly referenced by root guide: 0
