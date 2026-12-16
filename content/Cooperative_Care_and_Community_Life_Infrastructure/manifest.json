@@ -1,0 +1,21 @@
+{
+  "topic": "Cooperative_Care_and_Community_Life_Infrastructure",
+  "generated_on": "2026-12-16",
+  "language": "Traditional Chinese",
+  "counts": {
+    "data": 23,
+    "note": 24,
+    "idea": 10,
+    "term": 18,
+    "moc": 4,
+    "root": 1
+  },
+  "folder_structure": [
+    "data/",
+    "note/",
+    "idea/",
+    "term/",
+    "moc/"
+  ],
+  "method_note": "Literature notes summarize accessible abstracts, official pages and bibliographic records. Where full text was restricted or not inspected, the note explicitly avoids inferring unverified findings."
+}

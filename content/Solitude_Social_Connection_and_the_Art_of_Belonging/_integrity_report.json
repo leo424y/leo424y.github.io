@@ -1,0 +1,36 @@
+{
+  "folder": "/mnt/data/Solitude_Social_Connection_and_the_Art_of_Belonging",
+  "counts": {
+    "data": 32,
+    "note": 35,
+    "idea": 14,
+    "term": 20,
+    "moc": 5
+  },
+  "markdown_files": 108,
+  "broken_link_count": 0,
+  "missing_wikilinks": [],
+  "missing_required_sections": [],
+  "missing_mermaid": [],
+  "research_date": "2026-12-16",
+  "coverage": [
+    "global comparative",
+    "North America",
+    "Europe",
+    "Japan",
+    "Aotearoa New Zealand / Māori",
+    "South Africa",
+    "Brazil",
+    "Colombia",
+    "Chile",
+    "15 LMICs qualitative review"
+  ],
+  "root_index_missing_cards": [],
+  "term_reciprocal_link_updates": [
+    "Ubuntu ↔ 歸屬感",
+    "Ubuntu ↔ 社會連結",
+    "Ubuntu ↔ 文化安全",
+    "Ubuntu ↔ 互惠",
+    "Ubuntu ↔ Whanaungatanga"
+  ]
+}

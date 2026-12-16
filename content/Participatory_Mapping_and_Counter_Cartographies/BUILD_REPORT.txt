@@ -1,0 +1,7 @@
+data: 23
+note: 40
+idea: 11
+term: 23
+moc: 5
+total Markdown notes (including book guide): 103
+unresolved wikilinks: 0
