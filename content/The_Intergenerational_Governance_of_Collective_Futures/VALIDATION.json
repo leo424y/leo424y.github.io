@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "data": 29,
+    "note": 15,
+    "idea": 12,
+    "term": 23,
+    "moc": 5
+  },
+  "total_markdown_files": 86,
+  "missing_wikilinks": [],
+  "missing_required_sections": [],
+  "one_way_term_links": [],
+  "interview_cards_added": 3,
+  "zip_test": "passed"
+}
