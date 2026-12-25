@@ -1,0 +1,1 @@
+All wikilinks resolve. Markdown files: 113.

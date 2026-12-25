@@ -1,0 +1,6 @@
+Markdown knowledge vault audit
+root: The_Ecology_of_Enough_and_the_Culture_of_Grateful_Sufficiency
+guide: The_Ecology_of_Enough_and_the_Culture_of_Grateful_Sufficiency.md
+counts: {'data': 22, 'note': 20, 'idea': 12, 'term': 46, 'moc': 5}
+total_markdown: 106
+broken_wikilinks: []
