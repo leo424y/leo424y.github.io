@@ -1,0 +1,13 @@
+主題：The_Epistemology_of_Collective_Self_Correction_and_the_Practice_of_Wisdom
+格式：Obsidian 相容 Markdown（WikiLinks）
+
+data/：20 篇
+note/：11 篇
+idea/：8 篇
+term/：27 篇
+moc/：5 篇
+
+根目錄導讀：The_Epistemology_of_Collective_Self_Correction_and_the_Practice_of_Wisdom.md
+所有內部 WikiLinks 已完成存在性檢查。
+概念卡、概念地圖與其引用的筆記設有雙向連結。
+概念地圖含 Mermaid 關係圖。

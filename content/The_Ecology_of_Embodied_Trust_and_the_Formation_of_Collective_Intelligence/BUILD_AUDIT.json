@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "data": 26,
+    "note": 12,
+    "idea": 14,
+    "term": 49,
+    "moc": 4
+  },
+  "total_markdown_files": 106,
+  "broken_wikilinks": [],
+  "missing_template_sections": {
+    "data": [],
+    "note": [],
+    "idea": []
+  },
+  "term_bidirectional_edges": 114
+}
