@@ -1,0 +1,7 @@
+markdown_files: 77
+data: 21
+note: 15
+idea: 8
+term: 26
+moc: 5
+missing_internal_links: []
