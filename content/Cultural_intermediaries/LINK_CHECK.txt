@@ -1,0 +1,4 @@
+Markdown files: 78
+Counts: data=27, note=12, idea=9, term=23, moc=5
+Unresolved internal links: 0
+All internal wikilinks resolve to a Markdown file.
